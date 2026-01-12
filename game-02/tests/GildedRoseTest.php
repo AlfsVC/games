@@ -15,6 +15,7 @@ class GildedRoseTest extends TestCase
         $items = [new Item('foo', 0, 0)];
         $gildedRose = new GildedRose($items);
         $gildedRose->updateQuality();
-        $this->assertSame('fixme', $items[0]->name);
+        // Cambie 'fixme' por 'foo'
+        $this->assertSame('foo', $items[0]->name);
     }
 }
